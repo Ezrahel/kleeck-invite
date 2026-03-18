@@ -1,0 +1,40 @@
+import '../models/event.dart';
+
+final List<Event> mockEvents = [
+  Event(
+    id: '1',
+    title: 'Neon Pulse Festival',
+    description: 'Get ready for the most immersive audiovisual experience of the summer. Neon Pulse brings together top-tier underground DJs and world-class light designers.',
+    dateTime: DateTime(2024, 10, 24, 20, 0),
+    location: 'Brooklyn Mirage, NY',
+    imageUrl: 'https://images.unsplash.com/photo-1514525253361-bee208470a1e?q=80&w=1000&auto=format&fit=crop',
+    price: 0,
+    category: 'Music',
+    organizer: 'Electric Events Co.',
+    attendees: 1200,
+  ),
+  Event(
+    id: '2',
+    title: 'Gatherly Tech Summit 2024',
+    description: 'Join industry leaders for a day of innovation, networking, and insightful talks about the future of technology.',
+    dateTime: DateTime(2024, 11, 2, 9, 0),
+    location: 'Javits Center, NY',
+    imageUrl: 'https://images.unsplash.com/photo-1540575861501-7cf05a4b125a?q=80&w=1000&auto=format&fit=crop',
+    price: 150.0,
+    category: 'Tech',
+    organizer: 'TechConnect',
+    attendees: 3800,
+  ),
+  Event(
+    id: '3',
+    title: 'Sunset Zen Yoga',
+    description: 'Find your inner peace with a guided yoga session at sunset. All levels welcome.',
+    dateTime: DateTime(2024, 11, 5, 17, 30),
+    location: 'The High Line, NY',
+    imageUrl: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1000&auto=format&fit=crop',
+    price: 15.0,
+    category: 'Wellness',
+    organizer: 'ZenFlow',
+    attendees: 88,
+  ),
+];
